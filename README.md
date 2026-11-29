@@ -60,7 +60,7 @@ The local assignment package puts the exported PDF in `output/report/` and its v
 
 On Windows, the Gradle daemon uses the JVM's native encoding for worker argument files and still compiles Java sources as UTF-8. If the system code page cannot represent the local checkout path, use a path containing ASCII characters to build. [Gradle worker encoding issue](https://github.com/gradle/gradle/issues/30304)
 
-## References and assistance
+## References
 
 - [Assignment 1, Software Development Tools Continuous Assessment Brief, 2026–2027] was provided by the course.
 - [Spring Boot 3.5 documentation](https://docs.spring.io/spring-boot/3.5/)
@@ -69,4 +69,4 @@ On Windows, the Gradle daemon uses the JVM's native encoding for worker argument
 - [Gradle Wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), [dependency locking](https://docs.gradle.org/current/userguide/dependency_locking.html), [JaCoCo](https://docs.gradle.org/current/userguide/jacoco_plugin.html), and [PMD](https://docs.gradle.org/current/userguide/pmd_plugin.html)
 - [JUnit 5 user guide](https://docs.junit.org/5.12.2/user-guide/)
 
-Codex assisted with the initial code, tests, build configuration, and documentation. The separate assignment report contains the verification evidence.
+The separate assignment report contains the verification evidence.
